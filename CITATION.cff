@@ -4,6 +4,8 @@ title: "Erdős Problem #36: exact values a(41) = 16, a(50) = 20, a(51) = 20, a(5
 authors:
   - family-names: Lo
     given-names: Serigne Saliou
+    orcid: "https://orcid.org/0009-0002-6889-5042"
+    email: saliou@zaleo.dev
 license: Apache-2.0
 repository-code: "https://github.com/saliou33/erdos36-exact-values"
 date-released: 2026-12-20

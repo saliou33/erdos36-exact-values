@@ -94,6 +94,7 @@ Versions: Lean `v4.38.0-rc1`, Mathlib commit `e3c7d0258ad7dc260b06acaf9937f538db
 
 ## Credits
 
+- Searches, Lean proofs and write-up: Serigne Saliou Lo, ORCID [0009-0002-6889-5042](https://orcid.org/0009-0002-6889-5042), saliou@zaleo.dev.
 - Lower bound: J. P. Samar (Lean proof above). It builds on E. P. White, Acta Arith. 208 (2023),
   [arXiv:2201.05704](https://arxiv.org/abs/2201.05704), and on the 2026 certificates collected at
   [teorth.github.io/optimizationproblems/constants/1b.html](https://teorth.github.io/optimizationproblems/constants/1b.html).
