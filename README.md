@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25450514.svg)](https://doi.org/10.5281/zenodo.25450514)
 
-Eight new exact values of [OEIS A393584](https://oeis.org/A393584), the finite version of the
+Nine new exact values of [OEIS A393584](https://oeis.org/A393584), the finite version of the
 Erdős minimum overlap problem ([Erdős Problem #36](https://www.erdosproblems.com/36)).
 Each one is checked in Lean 4. The one cited ingredient is J. P. Samar's published Lean theorem,
 which enters as an explicit hypothesis.
@@ -23,24 +23,25 @@ a(n) is the smallest M over all ways to split.
 | 58 | 23 | same, a(58) ≥ 22.08 | explicit split, max overlap 23 |
 | 69 | 27 | same, a(69) ≥ 26.26 (White's 0.379005 alone gives ≥ 26.15, also enough) | explicit split, max overlap 27 |
 | 71 | 28 | same, a(71) ≥ 27.03 | explicit split, max overlap 28 |
+| 74 | 29 | same, a(74) ≥ 28.17 (White's 0.379005 alone gives ≥ 28.05, also enough) | explicit split, max overlap 29 |
 | 79 | 31 | same, a(79) ≥ 30.07 | explicit split, max overlap 31 |
 | 92 | 36 | same, a(92) ≥ 35.02 | explicit split, max overlap 36 |
 
 The splits are in [`witnesses.txt`](witnesses.txt). They were found by simulated annealing.
 a(50) ≤ 20 also follows from a(25) = 10 and a(2n) ≤ 2a(n). As of 20 Dec 2026, A393584 lists
-a(1..33) and seven isolated values beyond 33, none of these eight. a(41) = 16, a(51) = 20 and a(69) = 27 need only the
+a(1..33) and seven isolated values beyond 33, none of these nine. a(41) = 16, a(51) = 20, a(69) = 27 and a(74) = 29 need only the
 peer-reviewed bound of White (2023); the other five need Samar's bound.
 
 ## What is proved and what is cited
 
 Proved here, in Lean 4, kernel-checked, standard axioms only (no `sorry`, no `native_decide`):
 
-- `Erdos36.W41.le`, `W50.le`, `W51.le`, `W58.le`, `W69.le`, `W71.le`, `W79.le`, `W92.le`: `minOverlap n ≤ T` from the explicit splits
+- `Erdos36.W41.le`, `W50.le`, `W51.le`, `W58.le`, `W69.le`, `W71.le`, `W74.le`, `W79.le`, `W92.le`: `minOverlap n ≤ T` from the explicit splits
   ([`Erdos36Exact/Witness/`](Erdos36Exact/Witness/), bit-mask checker in [`Fast.lean`](Erdos36Exact/Fast.lean)).
 - `Erdos36.M_le_minOverlap`: the formal-conjectures quantity `FC.M n` is at most our `minOverlap n`.
   [`Samar.lean`](Erdos36Exact/Samar.lean) copies the formal-conjectures definitions `Overlap`,
   `MaxOverlap`, `M` and `MinOverlapQuotient` word for word, in the namespace `Erdos36.FC`.
-- `Erdos36.minOverlap_41`, `minOverlap_50`, `minOverlap_51`, `minOverlap_58`, `minOverlap_69`, `minOverlap_71`, `minOverlap_79`, `minOverlap_92`, each of the form
+- `Erdos36.minOverlap_41`, `minOverlap_50`, `minOverlap_51`, `minOverlap_58`, `minOverlap_69`, `minOverlap_71`, `minOverlap_74`, `minOverlap_79`, `minOverlap_92`, each of the form
   `SamarBound → minOverlap n = T`.
 
 Cited, not rebuilt here: `SamarBound` is the statement of `minOverlap_lower_bound`
@@ -74,6 +75,7 @@ Expected output of the last command:
 'Erdos36.minOverlap_58' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos36.minOverlap_69' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos36.minOverlap_71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos36.minOverlap_74' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos36.minOverlap_79' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos36.minOverlap_92' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos36.W41.le' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -82,6 +84,7 @@ Expected output of the last command:
 'Erdos36.W58.le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos36.W69.le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos36.W71.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos36.W74.le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos36.W79.le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos36.W92.le' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
