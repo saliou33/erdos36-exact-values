@@ -1,5 +1,6 @@
 import Erdos36Exact.Fast
 import Erdos36Exact.Witness.W50
+import Erdos36Exact.Witness.W51
 import Erdos36Exact.Witness.W58
 import Erdos36Exact.Witness.W71
 
@@ -129,6 +130,10 @@ theorem eq_of_samar (hS : SamarBound) {n T : ℕ} {X : Finset ℕ} (hn : 1 ≤ n
 /-- a(50) = 20, given Samar's published Lean theorem. -/
 theorem minOverlap_50 (hS : SamarBound) : minOverlap 50 = 20 :=
   eq_of_samar hS (by norm_num) W50.witness (by norm_num)
+
+/-- a(51) = 20, given Samar's published Lean theorem (White's 0.379005 would also suffice). -/
+theorem minOverlap_51 (hS : SamarBound) : minOverlap 51 = 20 :=
+  eq_of_samar hS (by norm_num) W51.witness (by norm_num)
 
 /-- a(58) = 23, given Samar's published Lean theorem. -/
 theorem minOverlap_58 (hS : SamarBound) : minOverlap 58 = 23 :=

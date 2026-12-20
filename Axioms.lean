@@ -1,8 +1,10 @@
 import Erdos36Exact.Samar
 -- Each result depends only on propext, Classical.choice, Quot.sound (no sorry, no native_decide).
 #print axioms Erdos36.minOverlap_50
+#print axioms Erdos36.minOverlap_51
 #print axioms Erdos36.minOverlap_58
 #print axioms Erdos36.minOverlap_71
 #print axioms Erdos36.W50.le
+#print axioms Erdos36.W51.le
 #print axioms Erdos36.W58.le
 #print axioms Erdos36.W71.le
