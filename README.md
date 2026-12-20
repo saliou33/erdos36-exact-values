@@ -1,5 +1,7 @@
 # Erdős Problem #36: a(41) = 16, a(50) = 20, a(51) = 20, a(58) = 23, a(71) = 28, a(79) = 31, a(92) = 36
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25450515.svg)](https://doi.org/10.5281/zenodo.25450515)
+
 Seven new exact values of [OEIS A393584](https://oeis.org/A393584), the finite version of the
 Erdős minimum overlap problem ([Erdős Problem #36](https://www.erdosproblems.com/36)).
 Each one is checked in Lean 4. The one cited ingredient is J. P. Samar's published Lean theorem,
@@ -91,6 +93,11 @@ It recounts every difference for each split and checks that T is the least integ
 
 Versions: Lean `v4.38.0-rc1`, Mathlib commit `e3c7d0258ad7dc260b06acaf9937f538dbd15898`
 (pinned in `lake-manifest.json`).
+
+## How to cite
+
+Serigne Saliou Lo, *Erdős Problem #36: exact values of OEIS A393584 (Lean 4)*, v1.4.0, Zenodo, 2026.
+DOI: [10.5281/zenodo.25450515](https://doi.org/10.5281/zenodo.25450515). See also [`CITATION.cff`](CITATION.cff).
 
 ## Credits
 

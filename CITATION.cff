@@ -10,6 +10,11 @@ license: Apache-2.0
 repository-code: "https://github.com/saliou33/erdos36-exact-values"
 date-released: 2026-12-20
 version: 1.4.0
+doi: 10.5281/zenodo.25450515
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25450515
+    description: Zenodo archive of v1.4.0
 keywords:
   - Erdős problems
   - minimum overlap problem
