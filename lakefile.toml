@@ -1,0 +1,11 @@
+name = "Erdos36Exact"
+defaultTargets = ["Erdos36Exact"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "e3c7d0258ad7dc260b06acaf9937f538dbd15898"
+
+[[lean_lib]]
+name = "Erdos36Exact"
+globs = ["Erdos36Exact.+"]
