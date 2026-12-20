@@ -5,8 +5,10 @@ import Erdos36Exact.Samar
 #print axioms Erdos36.minOverlap_51
 #print axioms Erdos36.minOverlap_58
 #print axioms Erdos36.minOverlap_71
+#print axioms Erdos36.minOverlap_79
 #print axioms Erdos36.W41.le
 #print axioms Erdos36.W50.le
 #print axioms Erdos36.W51.le
 #print axioms Erdos36.W58.le
 #print axioms Erdos36.W71.le
+#print axioms Erdos36.W79.le
