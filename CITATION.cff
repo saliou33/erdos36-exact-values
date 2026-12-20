@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use these results, please cite them as below, and cite J. P. Samar's lower-bound proof."
-title: "Erdős Problem #36: exact values a(41) = 16, a(50) = 20, a(51) = 20, a(58) = 23, a(69) = 27, a(71) = 28, a(74) = 29, a(79) = 31, a(92) = 36 of OEIS A393584 (Lean 4)"
+title: "Erdős Problem #36: exact values a(41) = 16, a(46) = 18, a(50) = 20, a(51) = 20, a(58) = 23, a(69) = 27, a(71) = 28, a(74) = 29, a(79) = 31, a(92) = 36 of OEIS A393584 (Lean 4)"
 authors:
   - family-names: Lo
     given-names: Serigne Saliou
@@ -9,7 +9,7 @@ authors:
 license: Apache-2.0
 repository-code: "https://github.com/saliou33/erdos36-exact-values"
 date-released: 2026-12-20
-version: 1.6.0
+version: 1.7.0
 doi: 10.5281/zenodo.25450514
 identifiers:
   - type: doi

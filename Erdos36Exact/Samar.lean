@@ -8,6 +8,7 @@ import Erdos36Exact.Witness.W79
 import Erdos36Exact.Witness.W92
 import Erdos36Exact.Witness.W69
 import Erdos36Exact.Witness.W74
+import Erdos36Exact.Witness.W46
 
 /-!
 # Bridge to the formal-conjectures definition, and the exact values a(50), a(58), a(71)
@@ -167,5 +168,9 @@ theorem minOverlap_69 (hS : SamarBound) : minOverlap 69 = 27 :=
 /-- a(74) = 29, given Samar's published Lean theorem (White's 0.379005 also suffices: 28.05). -/
 theorem minOverlap_74 (hS : SamarBound) : minOverlap 74 = 29 :=
   eq_of_samar hS (by norm_num) W74.witness (by norm_num)
+
+/-- a(46) = 18, given Samar's published Lean theorem (White's 0.379005 also suffices: 17.43). -/
+theorem minOverlap_46 (hS : SamarBound) : minOverlap 46 = 18 :=
+  eq_of_samar hS (by norm_num) W46.witness (by norm_num)
 
 end Erdos36
