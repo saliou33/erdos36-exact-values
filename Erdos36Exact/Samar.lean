@@ -8,6 +8,10 @@ import Erdos36Exact.Witness.W79
 import Erdos36Exact.Witness.W92
 import Erdos36Exact.Witness.W69
 import Erdos36Exact.Witness.W74
+import Erdos36Exact.Witness.W87
+import Erdos36Exact.Witness.W113
+import Erdos36Exact.Witness.W100
+import Erdos36Exact.Witness.W64
 import Erdos36Exact.Witness.W46
 
 /-!
@@ -172,5 +176,21 @@ theorem minOverlap_74 (hS : SamarBound) : minOverlap 74 = 29 :=
 /-- a(46) = 18, given Samar's published Lean theorem (White's 0.379005 also suffices: 17.43). -/
 theorem minOverlap_46 (hS : SamarBound) : minOverlap 46 = 18 :=
   eq_of_samar hS (by norm_num) W46.witness (by norm_num)
+
+/-- a(87) = 34, given Samar's published Lean theorem (White's 0.379005 only gives 33). -/
+theorem minOverlap_87 (hS : SamarBound) : minOverlap 87 = 34 :=
+  eq_of_samar hS (by norm_num) W87.witness (by norm_num)
+
+/-- a(64) = 25, given Samar's published Lean theorem (White's 0.379005 gives 24.26, which also suffices). -/
+theorem minOverlap_64 (hS : SamarBound) : minOverlap 64 = 25 :=
+  eq_of_samar hS (by norm_num) W64.witness (by norm_num)
+
+/-- a(100) = 39, given Samar's published Lean theorem (White's 0.379005 gives 37.90, not enough). -/
+theorem minOverlap_100 (hS : SamarBound) : minOverlap 100 = 39 :=
+  eq_of_samar hS (by norm_num) W100.witness (by norm_num)
+
+/-- a(113) = 44, given Samar's published Lean theorem (White's 0.379005 gives 42.83, not enough). -/
+theorem minOverlap_113 (hS : SamarBound) : minOverlap 113 = 44 :=
+  eq_of_samar hS (by norm_num) W113.witness (by norm_num)
 
 end Erdos36

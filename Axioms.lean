@@ -20,3 +20,11 @@ import Erdos36Exact.Samar
 #print axioms Erdos36.W74.le
 #print axioms Erdos36.W79.le
 #print axioms Erdos36.W92.le
+#print axioms Erdos36.minOverlap_64
+#print axioms Erdos36.W64.le
+#print axioms Erdos36.minOverlap_87
+#print axioms Erdos36.W87.le
+#print axioms Erdos36.minOverlap_100
+#print axioms Erdos36.W100.le
+#print axioms Erdos36.minOverlap_113
+#print axioms Erdos36.W113.le
