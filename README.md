@@ -132,6 +132,6 @@ See also [`CITATION.cff`](CITATION.cff).
 - The reduction a(kn) ≤ k·a(n) and the use of the lower bound for single values follow the comments of
   Bert Dobbelaere and Chimdindu Denalex Orakwue in A393584.
 - Searches, Lean files and checks: Serigne Saliou Lo, with AI assistance (Claude, Anthropic).
-  The results were checked by the Lean kernel and by the independent script.
+  The results were checked by the Lean kernel and by the independent script. They have not been peer-reviewed.
 
 Apache-2.0, see [LICENSE](LICENSE).
